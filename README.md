@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Development has moved to [rbx-forge/kaji](https://github.com/rbx-forge/kaji/tree/main/tools/rbx-observe).** This repository is archived. Its releases and documentation stay online, so existing installs and links keep working; new releases are published from kaji.
+
 # rbx-observe
 
 Read the **public** storefront of a Roblox experience: passes, developer
